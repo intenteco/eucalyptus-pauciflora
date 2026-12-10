@@ -1,0 +1,21 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/eucalyptus-pauciflora> a eco:WoodyCanopySpecimen ;
+    dct:title "Eucalyptus pauciflora (Snow gum)" ;
+    dwc:scientificName "Eucalyptus pauciflora" ;
+    dwc:vernacularName "Snow gum" ;
+    dwc:order "Myrtales" ;
+    dwc:family "Myrtaceae" ;
+    eco:adultHeightM "12.0"^^xsd:decimal ;
+    eco:canopyWidthM "10.2"^^xsd:decimal ;
+    eco:rootDepthM "2.16"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:swayHz "0.32"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-pauciflora#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-pauciflora#socket_blossom> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-pauciflora#socket_root> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-pauciflora#socket_inspect> .
