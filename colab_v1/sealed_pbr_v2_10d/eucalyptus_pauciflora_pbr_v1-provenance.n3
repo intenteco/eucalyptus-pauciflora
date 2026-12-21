@@ -1,0 +1,18 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix src-lic: <https://ns.webcivics.net/source-asset-licensing/> .
+
+<qualia://eco-intent/eucalyptus-pauciflora/v2-pbr-clean> a src-lic:ConvertedEmbodiment ;
+src-lic:compiled10dCrc32c 2920708332 ;
+prov:wasDerivedFrom <qualia://eco-intent/eucalyptus-pauciflora/v2-pbr-clean#source> .
+
+<qualia://eco-intent/eucalyptus-pauciflora/v2-pbr-clean#source> a src-lic:SourceAssetRecord ;
+src-lic:sourceFormat "glb" ;
+src-lic:sourceByteLength 11819264 ;
+src-lic:sourceCrc32c 3118081034 ;
+src-lic:sourceSha256 "8b9e1c6b3370c8e21f5d2eec9eb0049c33bd923e3d541ffb4af55cf197c771f4"^^xsd:hexBinary ;
+src-lic:hasLicenseTier <https://ns.webcivics.net/source-asset-licensing/AuthorMoralRightsQualiaCcByNcNd> ;
+src-lic:spdxIdentifier "CC-BY-NC-ND-4.0" ;
+src-lic:attributionNotice "Copyright (c) 2026 Timothy Charles Holborn (history.civics.au / Eco-Intent Permissive Commons). Clean subject-only delighted multi-view PBR botanical mesh synthesized via Hunyuan3D-2.1 (Tencent Hunyuan Non-Commercial License) grounded in Eucalyptus pauciflora subsp. niphophila (Alpine Snow Gum) Snowy Mountains / Mt Kosciuszko evidence vault. CC BY-NC-ND 4.0 during development transitioning to Permissive Commons (PC-PAYDOWN-1.0)." .

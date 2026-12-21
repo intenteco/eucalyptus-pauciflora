@@ -1,38 +1,66 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# License: CC-BY-NC-ND-4.0 during development, transitioning to Permissive Commons (PC-PAYDOWN-1.0)
+# Reference: https://github.com/mediaprophet/license
+
 schema: "yaml-ld-q42/v2"
 "@id": "https://ecopunk.org/entity/taxa/eucalyptus-pauciflora"
 "@type": "HypermediaAssetManifest"
 name: "eucalyptus-pauciflora"
 slug: "eucalyptus-pauciflora"
-title: "Eucalyptus pauciflora (Snow gum)"
+title: "Eucalyptus pauciflora subsp. niphophila (Alpine Snow Gum)"
 domain: "biosphere"
 fiction: false
 export_ai_tools: true
-dcterms:title: "Eucalyptus pauciflora (Snow gum)"
+dcterms:title: "Eucalyptus pauciflora subsp. niphophila (Alpine Snow Gum)"
 dcterms:creator: "Timothy Charles Holborn"
 dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:rights: "Copyright (c) 2026 Timothy Charles Holborn. CC BY-NC-ND 4.0 during development transitioning to Permissive Commons (PC-PAYDOWN-1.0, https://github.com/mediaprophet/license)."
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: "Permissive Commons (PC-PAYDOWN-1.0) and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
   moral_rights_protected: true
+  human_agency_custody: "natural_person_author_stewardship"
+reusable_library:
+  library_scope: "history.civics.au"
+  multi_project_shared: true
+  historical_observation: "Dr. John Lhotsky (1834), A Journey from Sydney to the Australian Alps (Snowy Mountains / Mt Kosciuszko subalpine treeline corridor)"
+taxonomy:
+  scientific_name: "Eucalyptus pauciflora subsp. niphophila"
+  authority: "(Maiden & Blakely) L.A.S.Johnson & Blaxell"
+  vernacular_names:
+    - "Alpine Snow Gum"
+    - "Snow Gum"
+  order: "Myrtales"
+  family: "Myrtaceae"
+  genus: "Eucalyptus"
+  subgenus: "Eucalyptus"
+  section: "Cineraceae"
 computational_strata:
-  L0: "continuum_contact_ground_or_plinth_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+  L0: "continuum_subalpine_granitic_soil_snowpack_load_and_root_anchorage_m64"
+  L1: "rigid_gnarled_mallee_trunk_and_wind_sculpted_branching_skeleton_skl2"
+  L2: "soft_body_snow_load_flexion_wind_sway_and_foliage_cluster_dynamics"
+  L3: "material_chemistry_cuticular_snow_gum_wax_mottled_bark_pigments_and_cineole_bsdf"
+  L4: "cellular_thick_sclerophyllous_mesophyll_stomatal_crypts_and_lignotuber_cambium"
+  L5: "ecological_snowy_mountains_and_mt_kosciuszko_subalpine_treeline_socket_graph"
+  L6QuantumPhysics: "principled_bsdf_photonic_pbr_snow_glare_scattering_and_emf_coupling"
 artifacts:
   hmc: "dist/eucalyptus-pauciflora.hmc"
   primary_10d: "dist/eucalyptus-pauciflora-pbr.10d"
+  evidence_n3: "evidence.n3"
+  evidence_q42: "eucalyptus_pauciflora_evidence_v1.q42"
   gtop_q42: "dist/eucalyptus-pauciflora-gtop.q42"
   lore_q42: "dist/taxon.q42"
 odrl_policy:
   policy_id: "PC-PAYDOWN-1.0"
+  development_license: "CC-BY-NC-ND-4.0"
+  transition_license: "PC-PAYDOWN-1.0"
+  license_reference: "https://github.com/mediaprophet/license"
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0 / PC-PAYDOWN-1.0)"
 maturity_tier: "M0"
 provenance:
+  primary_source: "Dr. John Lhotsky, A Journey from Sydney to the Australian Alps (1834-1835); Snowy Mountains / Mt Kosciuszko subalpine botanical surveys"
+  epistemic_class: "EMPIRICAL"
   was_derived_from: "urn:sha256:b5abe6a810bfadbb8b63d64b0adc8fe71189736d328fc258f8315aa030512989"
   pre_upgrade_sha256: "b5abe6a810bfadbb8b63d64b0adc8fe71189736d328fc258f8315aa030512989"
