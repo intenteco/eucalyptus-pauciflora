@@ -1,0 +1,18 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix src-lic: <https://ns.webcivics.net/source-asset-licensing/> .
+
+<qualia://eco-intent/eucalyptus-pauciflora/v2-pbr-lod2> a src-lic:ConvertedEmbodiment ;
+src-lic:compiled10dCrc32c 1962725298 ;
+prov:wasDerivedFrom <qualia://eco-intent/eucalyptus-pauciflora/v2-pbr-lod2#source> .
+
+<qualia://eco-intent/eucalyptus-pauciflora/v2-pbr-lod2#source> a src-lic:SourceAssetRecord ;
+src-lic:sourceFormat "glb" ;
+src-lic:sourceByteLength 10597168 ;
+src-lic:sourceCrc32c 3912210396 ;
+src-lic:sourceSha256 "a3eee4856363b21b8169f44791ca2407622c7bd8e2901e985dcecee723debbc3"^^xsd:hexBinary ;
+src-lic:hasLicenseTier <https://ns.webcivics.net/source-asset-licensing/AuthorMoralRightsQualiaCcByNcNd> ;
+src-lic:spdxIdentifier "CC-BY-NC-ND-4.0" ;
+src-lic:attributionNotice "Copyright (c) 2026 Timothy Charles Holborn (history.civics.au / Eco-Intent Permissive Commons). UV-preserving decimated LOD2 PBR Snow Gum derived from Eucalyptus pauciflora v2 Open Master for dense native alpine bushland instancing. CC BY-NC-ND 4.0 transitioning to Permissive Commons (PC-PAYDOWN-1.0)." .
